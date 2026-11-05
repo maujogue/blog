@@ -144,4 +144,4 @@ Demander de l'aide à quelqu'un de plus expérimenté, ou juste avec une perspec
 
 ---
 
-*Dans le prochain épisode, je vous parlerai plus en détail de l'autre facette qui fait toute la différence pour gagner un hackathon. Un exercice difficile, effrayant, déroutant : le pitch !*
+*Dans le prochain épisode, je vous parlerai plus en détail de l'autre facette qui fait toute la différence pour gagner un hackathon. Un exercice difficile, effrayant, déroutant : [le pitch](/blog/hackathon3) !*

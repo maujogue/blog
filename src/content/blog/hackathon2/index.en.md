@@ -146,4 +146,4 @@ Asking for help from someone more experienced, or just with a different perspect
 
 ---
 
-*In the next episode, I'll tell you more about the other side of what makes all the difference in winning a hackathon. A hard, scary, disorienting exercise: the pitch!*
+*In the next episode, I'll tell you more about the other side of what makes all the difference in winning a hackathon. A hard, scary, disorienting exercise: [the pitch](/en/blog/hackathon3)!*

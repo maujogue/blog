@@ -86,7 +86,7 @@ Seven formats, seven subjects, seven settings. And yet, the same three ingredien
 ## Contents: your series in several episodes
 
 2. **[Winning without coding: product first](/en/blog/hackathon2)**: we won a hackathon without writing a single line. The hardest part was figuring out what to build.
-3. **The pitch, the exercise that makes all the difference**: and that took me 7 hackathons to take seriously.
+3. **[7 hackathons to understand the pitch](/en/blog/hackathon3)**: the exercise that makes all the difference, and that took me 7 hackathons to take seriously.
 4. **Different people in the same room**: domain experts, mentors, teammates: what you learn from others.
 5. **What a hackathon won't give you**: you should know before you go that it's not all sunshine.
 6. **Getting the most out of a hackathon**: before, during, after: choosing, preparing, showcasing.
