@@ -84,7 +84,7 @@ Sept formats, sept sujets, sept environnements. Et pourtant, on retrouve presque
 
 2. **[Gagner sans coder : le produit avant tout](/blog/hackathon2)** : on a gagné un hackathon sans écrire une ligne. Le plus dur, c'était de trouver quoi construire.
 3. **[7 hackathons pour comprendre le pitch](/blog/hackathon3)** : l'exercice qui fait toute la différence, et qu'il m'a fallu 7 hackathons pour prendre au sérieux.
-4. **Des gens différents dans la même pièce** : experts métier, mentors, coéquipiers : ce qu'on apprend des autres.
+4. **[Le hackathon, fabrique à rencontres et à souvenirs](/blog/hackathon4)** : experts métier, mentors, coéquipiers : ce qu'on apprend des autres.
 5. **Ce qu'un hackathon ne vous apportera pas** : il faut savoir avant d'y aller que tout n'est pas rose.
 6. **Rentabiliser un hackathon** : avant, pendant, après : choisir, préparer, valoriser.
 

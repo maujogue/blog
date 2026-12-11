@@ -110,4 +110,4 @@ Le chemin fut long, entre le mec qui apprend son pitch à 12h55 et celui qui s'e
 
 ---
 
-*Dans le prochain épisode : des gens différents dans la même pièce. Experts métier, mentors, coéquipiers : ce qu'on apprend des autres.*
+*Dans le prochain épisode : [des gens différents dans la même pièce](/blog/hackathon4). Experts métier, mentors, coéquipiers : ce qu'on apprend des autres.*

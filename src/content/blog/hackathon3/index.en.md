@@ -112,4 +112,4 @@ It only took me 7 hackathons!
 
 ---
 
-*In the next episode: different people in the same room. Domain experts, mentors, teammates: what you learn from others.*
+*In the next episode: [a memory and friendship machine](/en/blog/hackathon4). Domain experts, mentors, teammates: what you learn from others.*
